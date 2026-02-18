@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Tailwind directives – REQUIRED */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles using Tailwind-safe @layer */
+@layer base {
+  /* body {
+    @apply bg-gray-50 text-gray-900 font-sans;
+  } */
+   body {
+  @apply bg-gray-50 text-gray-800;
+  }
+}
+
+@layer components {
+  /* Buttons */
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-3 rounded-lg transition-all duration-200 shadow-sm hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-blue-700 font-medium px-6 py-3 rounded-lg border-2 border-blue-500 transition-all duration-200;
+  }
+
+  /* Card */
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200 p-6 transition-all duration-200 hover:shadow-md;
+  }
+
+  /* Input & Label */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-all duration-200 outline-none;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-700 mb-2;
+  }
+}
+
+/* Gradient & Animations */
+.gradient-bg {
+  background: linear-gradient(135deg, #0d9999 0%, #5700e6 100%);
+}
+
+.ai-pulse {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(87, 0, 230, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(87, 0, 230, 0.5);
+  }
+}
